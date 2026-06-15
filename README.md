@@ -1,126 +1,224 @@
-# 📊 Data Analytics Project
+# 🛍️ Customer Shopping Behaviour Analysis
 
-## Overview
+## 📌 Overview
 
-This project demonstrates an end-to-end Data Analytics workflow, covering data loading, cleaning, exploratory data analysis (EDA), SQL-based data querying, dashboard development, and reporting. The objective is to transform raw data into actionable insights through analytical techniques and visualization tools.
+This project analyzes customer shopping behavior using a retail transaction dataset to uncover insights into purchasing patterns, customer demographics, spending habits, loyalty, and subscription behavior.
 
----
+The project follows a complete Data Analytics workflow, including data cleaning, exploratory data analysis (EDA), SQL-based business analysis using PostgreSQL, dashboard development in Power BI, and business reporting.
 
-## Dataset
-
-The dataset used in this project contains structured records that were analyzed to identify trends, patterns, and key business insights.
-
-**Dataset Features:**
-
-* Multiple attributes describing customer/business activity
-* Numerical and categorical variables
-* Suitable for exploratory analysis and visualization
+The goal is to transform raw customer transaction data into actionable insights that support data-driven business decisions.
 
 ---
 
-## Tools & Technologies
+## 📊 Dataset
 
-* **Python** – Data processing and analysis
-* **Pandas** – Data manipulation
-* **NumPy** – Numerical operations
-* **Matplotlib & Seaborn** – Data visualization
-* **PostgreSQL** – SQL querying and analysis
-* **Power BI** – Interactive dashboard creation
-* **Microsoft PowerPoint** – Presentation of findings
+The dataset contains customer transaction records from a retail shopping platform.
+
+### Dataset Information
+
+* **Rows:** 3,900
+* **Columns:** 18
+
+### Key Features
+
+* Customer ID
+* Age
+* Gender
+* Location
+* Subscription Status
+* Item Purchased
+* Category
+* Purchase Amount
+* Review Rating
+* Previous Purchases
+* Discount Applied
+* Promo Code Used
+* Shipping Type
+* Season
+* Color
+* Size
+* Frequency of Purchases
+
+### Data Quality
+
+* 37 missing values found in the **Review Rating** column.
+* Missing ratings were imputed using category-wise median values.
 
 ---
 
-## Project Workflow
+## 🛠️ Tools & Technologies
+
+| Tool                 | Purpose                   |
+| -------------------- | ------------------------- |
+| Python               | Data Analysis & Cleaning  |
+| Pandas               | Data Manipulation         |
+| NumPy                | Numerical Operations      |
+| Matplotlib           | Data Visualization        |
+| Seaborn              | Exploratory Data Analysis |
+| PostgreSQL           | SQL Analysis              |
+| Power BI             | Dashboard Development     |
+| Microsoft PowerPoint | Presentation of Findings  |
+
+---
+
+## 🔄 Project Workflow
 
 ### 1. Data Loading
 
-* Imported dataset into Python
-* Examined structure, data types, and summary statistics
+* Imported dataset into Python.
+* Explored dataset structure and data types.
+* Checked for missing values and duplicates.
 
 ### 2. Data Cleaning
 
-* Handled missing values
-* Removed duplicates
-* Corrected data inconsistencies
-* Prepared dataset for analysis
+* Handled missing review ratings.
+* Standardized column names.
+* Removed inconsistencies.
+* Prepared dataset for analysis.
 
 ### 3. Exploratory Data Analysis (EDA)
 
-* Generated descriptive statistics
-* Identified trends and patterns
-* Created visualizations for better understanding
-* Analyzed relationships between variables
+Performed analysis on:
 
-### 4. SQL Analysis (PostgreSQL)
+* Customer demographics
+* Purchase amount distribution
+* Product categories
+* Shopping frequency
+* Subscription behavior
+* Customer ratings
 
-* Imported cleaned data into PostgreSQL
-* Executed SQL queries to answer business questions
-* Performed aggregations, filtering, sorting, and grouping operations
+### 4. Feature Engineering
 
-### 5. Power BI Dashboard
+Created new analytical features:
 
-* Built interactive dashboards
-* Added KPI cards, charts, and filters
-* Visualized key insights and performance metrics
+* Age Groups
+* Spending Levels
+* Loyalty Score
+* Purchase Frequency in Days
 
-### 6. Reporting & Presentation
+### 5. SQL Analysis (PostgreSQL)
 
-* Documented findings in a detailed report
-* Created a PowerPoint presentation summarizing key insights and recommendations
+Business questions were answered using SQL queries, including:
+
+* Revenue by gender
+* Subscriber vs non-subscriber spending
+* Top-rated products
+* Discount usage analysis
+* Customer segmentation
+* Revenue by age group
+* Repeat buyer analysis
+
+### 6. Power BI Dashboard
+
+Developed an interactive dashboard to visualize:
+
+* Revenue trends
+* Customer demographics
+* Product performance
+* Subscription insights
+* Shopping behavior patterns
+
+### 7. Reporting & Presentation
+
+* Created a detailed project report.
+* Prepared a PowerPoint presentation highlighting key findings and recommendations.
 
 ---
 
-## Dashboard Highlights
+## 📈 Dashboard Highlights
 
 The Power BI dashboard includes:
 
-* Key Performance Indicators (KPIs)
-* Trend Analysis
-* Category-wise Performance
-* Interactive Filters and Slicers
-* Data-Driven Visualizations
+* KPI Cards
+
+  * Total Revenue
+  * Average Purchase Amount
+  * Total Customers
+
+* Customer Analysis
+
+  * Age Distribution
+  * Gender Distribution
+  * Subscription Status
+
+* Product Analysis
+
+  * Top Purchased Products
+  * Category Performance
+
+* Spending Analysis
+
+  * Purchase Amount by Age Group
+  * Spending Levels
+
+* Loyalty & Retention Analysis
+
+  * Previous Purchases
+  * Loyalty Segmentation
 
 ---
 
-## Key Results
+## 🔍 Key Insights
 
-* Identified important trends and patterns in the dataset
-* Generated actionable insights through SQL and EDA
-* Developed an interactive dashboard for decision-making
-* Presented findings through a professional report and presentation
+* Clothing emerged as the most popular product category.
+* Blouse was the most frequently purchased item.
+* Male customers contributed a significant share of purchases.
+* Subscription status influences customer spending behavior.
+* Customers using discounts often continue spending above average.
+* Highly rated products present strong opportunities for promotion.
+* Loyal customers generate substantial revenue and should be targeted through retention programs.
 
 ---
 
-## Project Structure
+## 💡 Business Recommendations
+
+* Focus marketing campaigns on the Clothing category.
+* Promote top-selling products through personalized offers.
+* Expand customer loyalty programs.
+* Increase subscription adoption through exclusive benefits.
+* Implement targeted discounts for high-value customers.
+* Leverage customer segmentation for personalized marketing.
+* Use predictive analytics to improve future business decisions.
+
+---
+
+## 📂 Project Structure
 
 ```text
+Customer-Shopping-Behaviour-Analysis/
+│
 ├── data/
-│   └── dataset.csv
+│   └── customer_shopping_behavior.csv
+│
 ├── notebooks/
-│   └── analysis.ipynb
+│   └── customer_shopping_behaviour_analysis.ipynb
+│
 ├── sql/
-│   └── queries.sql
+│   └── customer-shopping_database.sql
+│
 ├── dashboard/
-│   └── powerbi_dashboard.pbix
+│   └── customer_behaviour dashboard.pbix
+│
 ├── reports/
-│   ├── project_report.pdf
-│   └── presentation.pptx
-├── README.md
+│   ├── Customer Behaviour report.docx
+│   └── CustomerBehavior-ppt.pptx
+│
+└── README.md
 ```
 
-## How to Run
+## ▶️ How to Run
 
-### Clone the Repository
+### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/project-name.git
-cd project-name
+git clone https://github.com/yourusername/customer-shopping-behaviour-analysis.git
+cd customer-shopping-behaviour-analysis
 ```
 
-### Install Dependencies
+### Install Required Libraries
 
 ```bash
-pip install pandas numpy matplotlib seaborn psycopg2
+pip install pandas numpy matplotlib seaborn
 ```
 
 ### Run Analysis
@@ -129,19 +227,32 @@ pip install pandas numpy matplotlib seaborn psycopg2
 jupyter notebook
 ```
 
-Open the notebook and execute all cells to reproduce the analysis.
+Open the notebook and execute all cells.
 
-### SQL Queries
+### Run SQL Queries
 
 1. Import the cleaned dataset into PostgreSQL.
-2. Run the queries available in the `sql/queries.sql` file.
+2. Execute queries from the `business_queries.sql` file.
 
-### Dashboard
+### Open Dashboard
 
-Open the `.pbix` file in Power BI Desktop to explore the interactive dashboard.
+Open the `.pbix` file in Power BI Desktop to interact with the dashboard.
 
 ---
 
-## Conclusion
+## 🎯 Skills Demonstrated
 
-This project showcases the complete Data Analytics lifecycle, from raw data preparation and SQL analysis to dashboard development and business reporting. It demonstrates practical skills in Python, PostgreSQL, Power BI, and data-driven decision-making.
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Feature Engineering
+* SQL Querying
+* PostgreSQL
+* Data Visualization
+* Power BI Dashboard Development
+* Business Intelligence
+* Report Writing
+* Data Storytelling
+
+---
+
+
